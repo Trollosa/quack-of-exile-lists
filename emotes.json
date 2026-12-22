@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "updated": "2026-12-22",
+  "grupos": [
+    "Currency",
+    "Quack"
+  ],
+  "emotes": [
+    {
+      "id": "orb-of-transmutation",
+      "nome": "Orb of Transmutation",
+      "grupo": "Currency",
+      "imagem": "item:Orb of Transmutation"
+    },
+    {
+      "id": "greater-orb-of-transmutation",
+      "nome": "Greater Orb of Transmutation",
+      "grupo": "Currency",
+      "imagem": "item:Greater Orb of Transmutation"
+    },
+    {
+      "id": "perfect-orb-of-transmutation",
+      "nome": "Perfect Orb of Transmutation",
+      "grupo": "Currency",
+      "imagem": "item:Perfect Orb of Transmutation"
+    },
+    {
+      "id": "orb-of-augmentation",
+      "nome": "Orb of Augmentation",
+      "grupo": "Currency",
+      "imagem": "item:Orb of Augmentation"
+    },
+    {
+      "id": "greater-orb-of-augmentation",
+      "nome": "Greater Orb of Augmentation",
+      "grupo": "Currency",
+      "imagem": "item:Greater Orb of Augmentation"
+    },
+    {
+      "id": "perfect-orb-of-augmentation",
+      "nome": "Perfect Orb of Augmentation",
+      "grupo": "Currency",
+      "imagem": "item:Perfect Orb of Augmentation"
+    },
+    {
+      "id": "orb-of-alchemy",
+      "nome": "Orb of Alchemy",
+      "grupo": "Currency",
+      "imagem": "item:Orb of Alchemy"
+    },
+    {
+      "id": "regal-orb",
+      "nome": "Regal Orb",
+      "grupo": "Currency",
+      "imagem": "item:Regal Orb"
+    },
+    {
+      "id": "greater-regal-orb",
+      "nome": "Greater Regal Orb",
+      "grupo": "Currency",
+      "imagem": "item:Greater Regal Orb"
+    },
+    {
+      "id": "perfect-regal-orb",
+      "nome": "Perfect Regal Orb",
+      "grupo": "Currency",
+      "imagem": "item:Perfect Regal Orb"
+    },
+    {
+      "id": "exalted-orb",
+      "nome": "Exalted Orb",
+      "grupo": "Currency",
+      "imagem": "item:Exalted Orb",
+      "aliases": [
+        "ex",
+        "exalt"
+      ]
+    },
+    {
+      "id": "greater-exalted-orb",
+      "nome": "Greater Exalted Orb",
+      "grupo": "Currency",
+      "imagem": "item:Greater Exalted Orb"
+    },
+    {
+      "id": "perfect-exalted-orb",
+      "nome": "Perfect Exalted Orb",
+      "grupo": "Currency",
+      "imagem": "item:Perfect Exalted Orb"
+    },
+    {
+      "id": "chaos-orb",
+      "nome": "Chaos Orb",
+      "grupo": "Currency",
+      "imagem": "item:Chaos Orb",
+      "aliases": [
+        "chaos",
+        "c"
+      ]
+    },
+    {
+      "id": "greater-chaos-orb",
+      "nome": "Greater Chaos Orb",
+      "grupo": "Currency",
+      "imagem": "item:Greater Chaos Orb"
+    },
+    {
+      "id": "perfect-chaos-orb",
+      "nome": "Perfect Chaos Orb",
+      "grupo": "Currency",
+      "imagem": "item:Perfect Chaos Orb"
+    },
+    {
+      "id": "orb-of-annulment",
+      "nome": "Orb of Annulment",
+      "grupo": "Currency",
+      "imagem": "item:Orb of Annulment",
+      "aliases": [
+        "annul"
+      ]
+    },
+    {
+      "id": "divine-orb",
+      "nome": "Divine Orb",
+      "grupo": "Currency",
+      "imagem": "item:Divine Orb",
+      "aliases": [
+        "div",
+        "divine"
+      ]
+    },
+    {
+      "id": "vaal-orb",
+      "nome": "Vaal Orb",
+      "grupo": "Currency",
+      "imagem": "item:Vaal Orb"
+    },
+    {
+      "id": "fracturing-orb",
+      "nome": "Fracturing Orb",
+      "grupo": "Currency",
+      "imagem": "item:Fracturing Orb"
+    },
+    {
+      "id": "gnawed-jawbone",
+      "nome": "Gnawed Jawbone",
+      "grupo": "Currency",
+      "imagem": "item:Gnawed Jawbone"
+    },
+    {
+      "id": "preserved-jawbone",
+      "nome": "Preserved Jawbone",
+      "grupo": "Currency",
+      "imagem": "item:Preserved Jawbone"
+    },
+    {
+      "id": "ancient-jawbone",
+      "nome": "Ancient Jawbone",
+      "grupo": "Currency",
+      "imagem": "item:Ancient Jawbone"
+    },
+    {
+      "id": "qoe-moeda3-ouro-frente",
+      "nome": "Ouro",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_ouro_frente"
+    },
+    {
+      "id": "qoe-moeda3-prata-frente",
+      "nome": "Prata",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_prata_frente"
+    },
+    {
+      "id": "qoe-moeda3-bronze-frente",
+      "nome": "Bronze",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_bronze_frente"
+    },
+    {
+      "id": "qoe-moeda3-platina-frente",
+      "nome": "Platina",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_platina_frente"
+    },
+    {
+      "id": "qoe-moeda3-mithril-frente",
+      "nome": "Mithril",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_mithril_frente"
+    },
+    {
+      "id": "qoe-moeda3-electrum-frente",
+      "nome": "Electrum",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_electrum_frente"
+    },
+    {
+      "id": "qoe-moeda3-ouro-rosa-frente",
+      "nome": "Ouro rosé",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_ouro_rosa_frente"
+    },
+    {
+      "id": "qoe-moeda3-obsidiana-frente",
+      "nome": "Obsidiana",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_obsidiana_frente"
+    },
+    {
+      "id": "qoe-moeda3-jade-frente",
+      "nome": "Jade",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_jade_frente"
+    },
+    {
+      "id": "qoe-moeda3-cristal-frente",
+      "nome": "Cristal",
+      "grupo": "Quack",
+      "imagem": "pato:moeda3_cristal_frente"
+    },
+    {
+      "id": "qoe-selo-rubi-frente",
+      "nome": "Selo Rubi",
+      "grupo": "Quack",
+      "imagem": "pato:selo_rubi_frente"
+    },
+    {
+      "id": "qoe-selo-vinho-frente",
+      "nome": "Selo Vinho",
+      "grupo": "Quack",
+      "imagem": "pato:selo_vinho_frente"
+    },
+    {
+      "id": "qoe-selo-laranja-frente",
+      "nome": "Selo Laranja",
+      "grupo": "Quack",
+      "imagem": "pato:selo_laranja_frente"
+    },
+    {
+      "id": "qoe-selo-dourado-frente",
+      "nome": "Selo Dourado",
+      "grupo": "Quack",
+      "imagem": "pato:selo_dourado_frente"
+    },
+    {
+      "id": "qoe-selo-marfim-frente",
+      "nome": "Selo Marfim",
+      "grupo": "Quack",
+      "imagem": "pato:selo_marfim_frente"
+    },
+    {
+      "id": "qoe-selo-marrom-frente",
+      "nome": "Selo Marrom",
+      "grupo": "Quack",
+      "imagem": "pato:selo_marrom_frente"
+    },
+    {
+      "id": "qoe-selo-esmeralda-frente",
+      "nome": "Selo Esmeralda",
+      "grupo": "Quack",
+      "imagem": "pato:selo_esmeralda_frente"
+    },
+    {
+      "id": "qoe-selo-turquesa-frente",
+      "nome": "Selo Turquesa",
+      "grupo": "Quack",
+      "imagem": "pato:selo_turquesa_frente"
+    },
+    {
+      "id": "qoe-selo-safira-frente",
+      "nome": "Selo Safira",
+      "grupo": "Quack",
+      "imagem": "pato:selo_safira_frente"
+    },
+    {
+      "id": "qoe-selo-ametista-frente",
+      "nome": "Selo Ametista",
+      "grupo": "Quack",
+      "imagem": "pato:selo_ametista_frente"
+    },
+    {
+      "id": "qoe-selo-rosa-frente",
+      "nome": "Selo Rosa",
+      "grupo": "Quack",
+      "imagem": "pato:selo_rosa_frente"
+    },
+    {
+      "id": "qoe-selo-preto-frente",
+      "nome": "Selo Preto",
+      "grupo": "Quack",
+      "imagem": "pato:selo_preto_frente"
+    }
+  ]
+}

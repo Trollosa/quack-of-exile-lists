@@ -32,3 +32,7 @@ Os Quackers são os helpers cadastrados da aba **Ajuda da comunidade**. Cada um 
 3. Eles revisam, dão o cargo e colocam aqui. Quem abrir a aba depois já vê você.
 
 Mudanças nesta lista passam sempre por revisão: ninguém entra nem muda de cargo sozinho.
+
+## emotes.json
+
+Emotes das Notas do Quack of Exile. Cada entrada: `id` (escrito como `:id:` no texto), `nome`, `grupo` (`Currency` ou `Quack`), `imagem` (`item:Nome no jogo` para currency, imagem do poe.ninja; `pato:id` para as moedas do Quack, que vêm no programa) e `aliases` (outros jeitos de escrever). Nomes de itens em inglês, como no jogo.
