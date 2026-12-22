@@ -160,6 +160,30 @@
       "imagem": "item:Ancient Jawbone"
     },
     {
+      "id": "crimson-iron",
+      "nome": "Crimson Iron",
+      "grupo": "Currency",
+      "imagem": "item:Crimson Iron"
+    },
+    {
+      "id": "sanguine-iron",
+      "nome": "Sanguine Iron",
+      "grupo": "Currency",
+      "imagem": "item:Sanguine Iron"
+    },
+    {
+      "id": "sovereign-iron",
+      "nome": "Sovereign Iron",
+      "grupo": "Currency",
+      "imagem": "item:Sovereign Iron"
+    },
+    {
+      "id": "bloodvial-of-komaki",
+      "nome": "Bloodvial of Komaki",
+      "grupo": "Currency",
+      "imagem": "item:Bloodvial of Komaki"
+    },
+    {
       "id": "qoe-moeda3-ouro-frente",
       "nome": "Ouro",
       "grupo": "Quack",
