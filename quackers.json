@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updated": "2026-12-22",
+  "cargos": [
+    { "id": "patollosa", "nome": "PaTollosa", "cor": "#F2C94C", "descricao": "Criador do QoE, define cargos e regras", "ordem": 0 },
+    { "id": "revisor", "nome": "Revisor", "cor": "#6FCF97", "descricao": "Revisa os cadastros e ajuda a cuidar da lista", "ordem": 1 },
+    { "id": "mentor", "nome": "Mentor", "cor": "#56CCF2", "descricao": "Ajuda há tempo, ensina com calma", "ordem": 2 },
+    { "id": "quacker", "nome": "Quacker", "cor": "#BDBDBD", "descricao": "Helper cadastrado", "ordem": 3 },
+    { "id": "em-teste", "nome": "Em teste", "cor": "#9E9E9E", "descricao": "Entrou agora, ainda em avaliação", "ordem": 4 }
+  ],
+  "quackers": [
+    {
+      "nome": "",
+      "conta": "",
+      "cargo": "patollosa",
+      "idiomas": "português",
+      "horarios": "",
+      "especialidades": ["craft", "build", "trade", "campanha", "endgame", "filtro", "novato"],
+      "selo": "moeda3_ouro_frente",
+      "contato": "",
+      "desde": "2026-12",
+      "exemplo": true
+    }
+  ]
+}
