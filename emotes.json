@@ -136,6 +136,48 @@
       "imagem": "item:Vaal Orb"
     },
     {
+      "id": "orb-of-chance",
+      "nome": "Orb of Chance",
+      "grupo": "Currency",
+      "imagem": "item:Orb of Chance"
+    },
+    {
+      "id": "lesser-essence-of-the-body",
+      "nome": "Lesser Essence of the Body",
+      "grupo": "Currency",
+      "imagem": "item:Lesser Essence of the Body"
+    },
+    {
+      "id": "essence-of-the-body",
+      "nome": "Essence of the Body",
+      "grupo": "Currency",
+      "imagem": "item:Essence of the Body"
+    },
+    {
+      "id": "greater-essence-of-the-body",
+      "nome": "Greater Essence of the Body",
+      "grupo": "Currency",
+      "imagem": "item:Greater Essence of the Body"
+    },
+    {
+      "id": "perfect-essence-of-the-body",
+      "nome": "Perfect Essence of the Body",
+      "grupo": "Currency",
+      "imagem": "item:Perfect Essence of the Body"
+    },
+    {
+      "id": "artificers-orb",
+      "nome": "Artificer's Orb",
+      "grupo": "Currency",
+      "imagem": "item:Artificer's Orb"
+    },
+    {
+      "id": "orb-of-putrefaction",
+      "nome": "Orb of Putrefaction",
+      "grupo": "Currency",
+      "imagem": "item:Orb of Putrefaction"
+    },
+    {
       "id": "fracturing-orb",
       "nome": "Fracturing Orb",
       "grupo": "Currency",
