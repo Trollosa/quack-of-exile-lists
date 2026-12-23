@@ -160,6 +160,12 @@
       "imagem": "item:Perfect Essence of the Body"
     },
     {
+      "id": "essence-of-hysteria",
+      "nome": "Essence of Hysteria",
+      "grupo": "Currency",
+      "imagem": "item:Essence of Hysteria"
+    },
+    {
       "id": "artificers-orb",
       "nome": "Artificer's Orb",
       "grupo": "Currency",
@@ -302,6 +308,36 @@
       "nome": "Bloodvial of Komaki",
       "grupo": "Currency",
       "imagem": "item:Bloodvial of Komaki"
+    },
+    {
+      "id": "raw-bloodstone",
+      "nome": "Raw Bloodstone",
+      "grupo": "Currency",
+      "imagem": "item:Raw Bloodstone"
+    },
+    {
+      "id": "blazing-flux",
+      "nome": "Blazing Flux",
+      "grupo": "Currency",
+      "imagem": "item:Blazing Flux"
+    },
+    {
+      "id": "chilling-flux",
+      "nome": "Chilling Flux",
+      "grupo": "Currency",
+      "imagem": "item:Chilling Flux"
+    },
+    {
+      "id": "crackling-flux",
+      "nome": "Crackling Flux",
+      "grupo": "Currency",
+      "imagem": "item:Crackling Flux"
+    },
+    {
+      "id": "void-flux",
+      "nome": "Void Flux",
+      "grupo": "Currency",
+      "imagem": "item:Void Flux"
     },
     {
       "id": "qoe-moeda3-ouro-frente",
