@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "grupos": [
     "Currency",
     "Quack"
@@ -136,12 +136,6 @@
       "imagem": "item:Vaal Orb"
     },
     {
-      "id": "orb-of-chance",
-      "nome": "Orb of Chance",
-      "grupo": "Currency",
-      "imagem": "item:Orb of Chance"
-    },
-    {
       "id": "lesser-essence-of-the-body",
       "nome": "Lesser Essence of the Body",
       "grupo": "Currency",
@@ -172,10 +166,94 @@
       "imagem": "item:Artificer's Orb"
     },
     {
+      "id": "flesh-catalyst",
+      "nome": "Flesh Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Flesh Catalyst"
+    },
+    {
+      "id": "neural-catalyst",
+      "nome": "Neural Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Neural Catalyst"
+    },
+    {
+      "id": "carapace-catalyst",
+      "nome": "Carapace Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Carapace Catalyst"
+    },
+    {
+      "id": "uul-netols-catalyst",
+      "nome": "Uul-Netol's Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Uul-Netol's Catalyst"
+    },
+    {
+      "id": "xophs-catalyst",
+      "nome": "Xoph's Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Xoph's Catalyst"
+    },
+    {
+      "id": "tuls-catalyst",
+      "nome": "Tul's Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Tul's Catalyst"
+    },
+    {
+      "id": "eshs-catalyst",
+      "nome": "Esh's Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Esh's Catalyst"
+    },
+    {
+      "id": "chayulas-catalyst",
+      "nome": "Chayula's Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Chayula's Catalyst"
+    },
+    {
+      "id": "reaver-catalyst",
+      "nome": "Reaver Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Reaver Catalyst"
+    },
+    {
+      "id": "sibilant-catalyst",
+      "nome": "Sibilant Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Sibilant Catalyst"
+    },
+    {
+      "id": "skittering-catalyst",
+      "nome": "Skittering Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Skittering Catalyst"
+    },
+    {
+      "id": "adaptive-catalyst",
+      "nome": "Adaptive Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Adaptive Catalyst"
+    },
+    {
+      "id": "necrotic-catalyst",
+      "nome": "Necrotic Catalyst",
+      "grupo": "Currency",
+      "imagem": "item:Necrotic Catalyst"
+    },
+    {
       "id": "orb-of-putrefaction",
       "nome": "Orb of Putrefaction",
       "grupo": "Currency",
       "imagem": "item:Orb of Putrefaction"
+    },
+    {
+      "id": "orb-of-chance",
+      "nome": "Orb of Chance",
+      "grupo": "Currency",
+      "imagem": "item:Orb of Chance"
     },
     {
       "id": "fracturing-orb",
