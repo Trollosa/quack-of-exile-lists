@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "updated": "2026-12-29",
+  "convite": "https://discord.gg/rsyvupRRjR",
+  "sobre": [
+    "Saber primeiro quando sai versão nova e o que mudou",
+    "Mandar bugs e ideias num lugar só",
+    "Tirar dúvidas e achar guilds e Quackers"
+  ],
+  "canais": [
+    { "categoria": "Comece aqui", "nome": "boas-vindas-e-regras", "tipo": "Só leitura", "descricao": "Regras, o que é o [QoE] e onde baixar" },
+    { "categoria": "Comece aqui", "nome": "anúncios", "tipo": "Só leitura", "descricao": "Versão nova, com o que mudou e o link do zip" },
+    { "categoria": "Comece aqui", "nome": "como-usar", "tipo": "Só leitura", "descricao": "Um tópico por aba: atalhos, QuackCheck, Craft, Baú, Filtros, Patolay" },
+    { "categoria": "App", "nome": "bugs", "tipo": "Fórum", "descricao": "Um tópico por bug, com a versão e um print" },
+    { "categoria": "App", "nome": "ideias", "tipo": "Fórum", "descricao": "Um tópico por ideia" },
+    { "categoria": "Comunidade", "nome": "geral", "tipo": "Texto", "descricao": "Conversa livre sobre o app e o PoE2" },
+    { "categoria": "Comunidade", "nome": "peça-ajuda", "tipo": "Fórum", "descricao": "Dúvidas de jogo, atendidas pelos Quackers" }
+  ],
+  "regras": [
+    "Respeito: nada de ofensa, preconceito ou ataque pessoal.",
+    "Nada de RMT: não vale vender ou comprar item, moeda ou conta por dinheiro.",
+    "Ajuda dos Quackers é gratuita.",
+    "Bug vai em #bugs, com a versão do [QoE] e um print. Ideia vai em #ideias.",
+    "Sem spam, propaganda ou link suspeito. Download só pelo link oficial em #anúncios.",
+    "Nunca peça nem passe senha, login do trade ou código de conta."
+  ]
+}

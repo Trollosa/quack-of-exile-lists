@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "guias": [
+    {
+      "id": "aldurs-legacy",
+      "nome": "Aldur's Legacy",
+      "tipo": "Expedition",
+      "patch": "1.0.1",
+      "atualizado": "2026-12-30",
+      "resumo": "Rune que destrói um único Kalguuran ou Ezomyte e vira a Legacy Rune dele. O jeito de mirar nela é um Verisium Remnant de 10 slots com a Power Rune já no slot 3, em área de nível 78 ou mais.",
+      "precos": [ "Aldur's Legacy", "Expedition Logbook", "Liquid Verisium" ],
+      "categorias": [ "Runes", "Expedition", "Verisium", "Currency" ],
+      "secoes": [
+        {
+          "titulo": "O que precisa antes",
+          "itens": [
+            "Expedition liberada: a quest começa com Dannig e Farrow no Act 4 e segue no Atlas, nas Ruins of Kingsmarch.",
+            "Mapas com área de nível 78 ou mais: normalmente Waystone Tier 14, e Tier 15 chega a 79.",
+            "Build que aguenta nove waves seguidas, cada uma com um mod a mais que a anterior."
+          ]
+        },
+        {
+          "titulo": "Passo a passo",
+          "numerada": true,
+          "itens": [
+            "Consiga Expedition Logbooks. A partir da área 78 eles caem em Expeditions comuns: exploda as bandeiras vermelhas duplas, que marcam os Runic Monsters. Também dá para comprar no Currency Exchange.",
+            "Use o Logbook no Atlas e procure Grand Expeditions: têm mais explosivos e muito mais Remnants que a Expedition comum.",
+            "Antes de detonar, olhe o slot já preenchido de cada Remnant. Ele não muda e decide quais recompensas aparecem.",
+            "Procure 10 slots com a Power Rune no slot 3. Se Aldur's Legacy estiver na lista, escolha: sem escolha, o jogo sorteia uma.",
+            "Mate as nove waves e quebre o Remnant para pegar a recompensa."
+          ]
+        },
+        {
+          "titulo": "Ordem das 10 runes no Remnant",
+          "numerada": true,
+          "itens": [
+            "Celestial: monstros explodem ao morrer. Perigosa para melee.",
+            "Wisdom: mais experiência. Sem risco.",
+            "Power: já vem preenchida e deixa os outros mods mais fortes.",
+            "Prismatic: os monstros dão Shock e Chill e ganham resistência elemental. Ruim para builds elementais.",
+            "Fire: dano de fogo extra. Tranquila com a resistência no máximo.",
+            "Death: monstros mortos podem se juntar em outros mais fortes.",
+            "Earth: perigos no chão. Continue se movendo.",
+            "Protective: escudos que só deixam causar dano de perto. Ruim para builds à distância.",
+            "Time: um monstro morto pode voltar com raridade maior.",
+            "Bond: um raro pode passar um mod adiante quando morre."
+          ],
+          "nota": "A primeira wave vem com as duas primeiras runes, e cada wave seguinte soma mais uma, da esquerda para a direita. A última é a mais difícil."
+        },
+        {
+          "titulo": "Atlas para ver mais Remnants",
+          "itens": [
+            "Steady Development: opção Remnants, que põe um Verisium Remnant a mais.",
+            "Expanding Territory: opção Remnants.",
+            "Double or Nothing: opção Double, com 25% de chance de passar uma segunda rune adiante. Se estiver morrendo, use Nothing.",
+            "Feeling Lucky?: libera o Liquid Verisium com o Farrow. Ele sorteia de novo as runes e o número de slots de um Remnant, uma vez por Remnant. Vale nos que não têm nada bom."
+          ]
+        },
+        {
+          "titulo": "Se não achar o de 10 slots",
+          "itens": [
+            "Remnants de 9 e 10 slots são raros, e ninguém publicou a chance. Conte com muitos mapas sem ver nenhum.",
+            "Power no slot 3 também paga Divine Orb em Remnants menores: 1 com 4 slots, 2 com 5, 3 com 6 e 10 com 9.",
+            "Com nove slots, Power no slot 1 pode dar Mirror of Kalandra, e no slot 2, Hinekora's Lock.",
+            "Farmar Divine Orb e comprar no Currency Exchange é o caminho mais previsível. Compare com o preço ao lado."
+          ]
+        },
+        {
+          "titulo": "Usar ou vender",
+          "itens": [
+            "Para usar: ponha num único Kalguuran ou Ezomyte que não seja Corrupted, com um Augment Socket vazio. O único é destruído.",
+            "A Legacy Rune costuma vir mais fraca que o mod original. Confira o valor antes de gastar um único caro.",
+            "Pede nível 65, só vale uma Legacy Rune por personagem, e depois de colocada ela não sai mais.",
+            "O preço subiu de cerca de 16 para 219 Divine Orbs entre 13 e 29 de dezembro. Olhe o de hoje antes de vender ou comprar."
+          ]
+        }
+      ],
+      "fontes": [
+        { "nome": "Raid Relay: Grand Expedition", "url": "https://raidrelay.com/poe-2-grand-expedition-farming" },
+        { "nome": "RankedBoost: Aldur's Legacy", "url": "https://rankedboost.com/path-of-exile-2/currency-prices/aldurs-legacy/" },
+        { "nome": "ConquestCapped: Remnants e runes", "url": "https://conquestcapped.com/guides/path-of-exile-2/expedition-remnants-runes/" },
+        { "nome": "AllThings.How: Legacy Runes", "url": "https://allthings.how/path-of-exile-2-aldurs-legacy/" },
+        { "nome": "Dads of Exile: preço", "url": "https://dadsofexile.com/price/aldur-s-legacy" }
+      ]
+    }
+  ]
+}
